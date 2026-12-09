@@ -195,7 +195,10 @@ class SUForm(forms.ModelForm):
         user = kwargs.pop("user", None)
         super(SUForm, self).__init__(*args, **kwargs)
         if not self.instance.number:
-            self.fields["number"].widget.attrs["value"] = 0
+            if self.instance.locus:
+                self.fields["number"].disabled = True
+            else:
+                self.fields["number"].widget.attrs["value"] = 0
         self.fields["recordedby"].initial = user
         self.fields["locus"].disabled = True
         self.fields["seasons"].widget.attrs["size"] = Season.objects.all().count()

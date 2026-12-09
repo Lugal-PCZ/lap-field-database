@@ -311,6 +311,8 @@ class SU(models.Model):
     def __str__(self):
         if str(self.locus).startswith("Wall"):  # special case for a handful of contexts that were named "Wall n"
             return self.locus
+        elif "LAPTT" in str(self.locale):  # special case for layer names in Reed’s sondages
+            return f"Layer {self.locus}"
         elif self.locus:
             return f"Locus {self.locus}"
         elif self.prefix and self.number:

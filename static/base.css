@@ -60,7 +60,7 @@ button {
     cursor: pointer;
 }
 
-.nextrecordlink {
+.prevnextrecordlink {
     font-weight: 200;
     margin-left: 3px;
     visibility: hidden;

@@ -135,13 +135,15 @@ function makePrevAndNextRecordLinks() {
     const nextId = ids_list[currentIdIndex + 1];
     const prevUrl = window.location.pathname.replace(`/${current_id}/`, `/${prevId}/`);
     const nextUrl = window.location.pathname.replace(`/${current_id}/`, `/${nextId}/`);
-    if (prevId) {
-      document.getElementById("prev_record").setAttribute("href", prevUrl);
-      document.getElementById("prev_record").style["visibility"] = "visible"
-    };
-    if (nextId) {
-      document.getElementById("next_record").setAttribute("href", nextUrl);
-      document.getElementById("next_record").style["visibility"] = "visible"
+    if (ids_list.includes(current_id)) {
+      if (prevId) {
+        document.getElementById("prev_record").setAttribute("href", prevUrl);
+        document.getElementById("prev_record").style["visibility"] = "visible"
+      };
+      if (nextId) {
+        document.getElementById("next_record").setAttribute("href", nextUrl);
+        document.getElementById("next_record").style["visibility"] = "visible"
+      };
     };
   };
 }

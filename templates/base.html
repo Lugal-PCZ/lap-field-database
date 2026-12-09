@@ -22,8 +22,8 @@
         <a href="/">LAP FIELD DATABASE</a> - {{ title }}
         {% if "New " in title or " Details" in title %}
         <img id="backarrow" src="{% static 'img/backarrow.svg' %}" onclick="returnToListView();" />
-        <a id="prev_record" class="nextrecordlink">&lt;</a>
-        <a id="next_record" class="nextrecordlink">&gt;</a>
+        <a id="prev_record" class="prevnextrecordlink">&lt;</a>
+        <a id="next_record" class="prevnextrecordlink">&gt;</a>
         {% endif %}
         <div id="popupmenus">
             <div onclick="toggleLogin()">
