@@ -83,8 +83,12 @@ class LocaleForm(forms.ModelForm):
             "name",
             "area",
             "method",
+            "geometry",
             "notes",
         ]
+        widgets = {
+            "geometry": forms.TextInput(),
+        }
 
     def form_name(self):
         return "LocaleForm"

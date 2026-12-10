@@ -29,6 +29,7 @@
     </table>
     <dl>
         <dt>Seasons:</dt><dd>{{ locale.seasons_list|default:blank|join:", " }}</dd>
+        <dt>Geometry (GeoJSON):</dt><dd>{{ locale.geometry|default:blank }}</dd>
         <dt>SUs and 1LAP/3LAP Loci:</dt><dd>{{ locale.sus_list|default:blank|join:", " }}</dd>
         <dt>Notes:</dt><dd>{{ locale.notes|default:blank|escape|linebreaksbr }}</dd>
     </dl>

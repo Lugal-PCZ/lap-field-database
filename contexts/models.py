@@ -33,6 +33,11 @@ class Locale(models.Model):
         choices=METHOD_CHOICES,
         null=False,
     )
+    geometry = models.JSONField(
+        null=True,
+        blank=True,
+        verbose_name="Geometry (GeoJSON)",
+    )
     notes = models.TextField(
         null=True,
         blank=True,
