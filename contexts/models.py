@@ -321,11 +321,11 @@ class SU(models.Model):
         elif self.locus:
             return f"Locus {self.locus}"
         elif self.prefix and self.number:
-            return f"SU {self.prefix.prefix}.{self.number}"
+            return f"SU {self.prefix.prefix}.{self.number:05d}"
         elif self.number is None:
             return f"SU 0 ({self.locale})"
         else:
-            return f"SU {self.number}"
+            return f"SU {self.number:05d}"
 
     def tracingexportname(
         self,
